@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-11-27T20:04:20.926Z",
-  "date": "2026-11-26",
+  "generatedAt": "2026-11-28T19:00:58.654Z",
+  "date": "2026-11-27",
   "yesterday": {
-    "orders": 15,
-    "revenueCents": 39300,
+    "orders": 16,
+    "revenueCents": 40900,
     "topProducts": [
       {
-        "name": "Basic Membership — 7 Day $1 Trial",
-        "orders": 8,
-        "revenueCents": 20400
-      },
-      {
         "name": "Basic Membership",
-        "orders": 2,
-        "revenueCents": 5800
+        "orders": 7,
+        "revenueCents": 19900
       },
       {
-        "name": "Left Hand Mastery Course",
-        "orders": 1,
-        "revenueCents": 5700
+        "name": "Premium Membership",
+        "orders": 2,
+        "revenueCents": 9400
+      },
+      {
+        "name": "Basic Membership — 7 Day $1 Trial",
+        "orders": 5,
+        "revenueCents": 8900
       }
     ]
   },
   "week": {
-    "orders": 93,
-    "revenueCents": 237600
+    "orders": 95,
+    "revenueCents": 244800
   },
   "month": {
-    "orders": 364,
-    "revenueCents": 945600
+    "orders": 380,
+    "revenueCents": 986500
   },
   "ytd": {
-    "orders": 6295,
-    "revenueCents": 14342605
+    "orders": 6311,
+    "revenueCents": 14383505
   }
 }
