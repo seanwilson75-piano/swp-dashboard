@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-11-28T19:00:58.654Z",
-  "date": "2026-11-27",
+  "generatedAt": "2026-11-29T19:27:53.371Z",
+  "date": "2026-11-28",
   "yesterday": {
-    "orders": 16,
-    "revenueCents": 40900,
+    "orders": 19,
+    "revenueCents": 84700,
     "topProducts": [
       {
+        "name": "Piano Breakthrough Session",
+        "orders": 1,
+        "revenueCents": 29700
+      },
+      {
         "name": "Basic Membership",
-        "orders": 7,
-        "revenueCents": 19900
+        "orders": 9,
+        "revenueCents": 24500
       },
       {
         "name": "Premium Membership",
-        "orders": 2,
-        "revenueCents": 9400
-      },
-      {
-        "name": "Basic Membership — 7 Day $1 Trial",
-        "orders": 5,
-        "revenueCents": 8900
+        "orders": 4,
+        "revenueCents": 18800
       }
     ]
   },
   "week": {
-    "orders": 95,
-    "revenueCents": 244800
+    "orders": 105,
+    "revenueCents": 306300
   },
   "month": {
-    "orders": 380,
-    "revenueCents": 986500
+    "orders": 401,
+    "revenueCents": 1078800
   },
   "ytd": {
-    "orders": 6311,
-    "revenueCents": 14383505
+    "orders": 6332,
+    "revenueCents": 14475805
   }
 }
