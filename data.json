@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-01T00:11:04.751Z",
-  "date": "2026-11-29",
+  "generatedAt": "2026-12-02T09:10:48.151Z",
+  "date": "2026-12-01",
   "yesterday": {
-    "orders": 10,
-    "revenueCents": 25700,
+    "orders": 13,
+    "revenueCents": 28200,
     "topProducts": [
       {
         "name": "Basic Membership",
-        "orders": 5,
-        "revenueCents": 14500
-      },
-      {
-        "name": "Premium Membership",
-        "orders": 1,
-        "revenueCents": 4700
+        "orders": 7,
+        "revenueCents": 19500
       },
       {
         "name": "Basic Membership — 7 Day $1 Trial",
+        "orders": 3,
+        "revenueCents": 8700
+      },
+      {
+        "name": "Get the Download for Praise Him (FREE)",
         "orders": 1,
-        "revenueCents": 2900
+        "revenueCents": 0
       }
     ]
   },
   "week": {
-    "orders": 108,
-    "revenueCents": 311700
+    "orders": 110,
+    "revenueCents": 306700
   },
   "month": {
-    "orders": 412,
-    "revenueCents": 1107400
+    "orders": 13,
+    "revenueCents": 28200
   },
   "ytd": {
-    "orders": 6343,
-    "revenueCents": 14504405
+    "orders": 6374,
+    "revenueCents": 14575005
   }
 }
