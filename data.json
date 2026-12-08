@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-06T19:26:10.245Z",
-  "date": "2026-12-05",
+  "generatedAt": "2026-12-08T00:37:46.965Z",
+  "date": "2026-12-06",
   "yesterday": {
-    "orders": 10,
-    "revenueCents": 26100,
+    "orders": 12,
+    "revenueCents": 33500,
     "topProducts": [
       {
         "name": "Basic Membership",
-        "orders": 5,
-        "revenueCents": 14500
+        "orders": 6,
+        "revenueCents": 17400
       },
       {
         "name": "Basic Membership — 7 Day $1 Trial",
-        "orders": 4,
-        "revenueCents": 11600
+        "orders": 3,
+        "revenueCents": 8700
       },
       {
-        "name": "Hear Any Chord — Free Ear Training Chart",
+        "name": "Premium Membership",
         "orders": 1,
-        "revenueCents": 0
+        "revenueCents": 4700
       }
     ]
   },
   "week": {
-    "orders": 76,
-    "revenueCents": 193800
+    "orders": 78,
+    "revenueCents": 201600
   },
   "month": {
-    "orders": 50,
-    "revenueCents": 131500
+    "orders": 62,
+    "revenueCents": 165000
   },
   "ytd": {
-    "orders": 6411,
-    "revenueCents": 14678305
+    "orders": 6425,
+    "revenueCents": 14717605
   }
 }
