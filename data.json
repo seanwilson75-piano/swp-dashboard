@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-10T01:36:49.118Z",
-  "date": "2026-12-08",
+  "generatedAt": "2026-12-11T04:32:08.461Z",
+  "date": "2026-12-09",
   "yesterday": {
-    "orders": 8,
-    "revenueCents": 25000,
+    "orders": 10,
+    "revenueCents": 26100,
     "topProducts": [
       {
         "name": "Basic Membership — 7 Day $1 Trial",
-        "orders": 4,
-        "revenueCents": 11600
+        "orders": 7,
+        "revenueCents": 20300
       },
       {
         "name": "Basic Membership",
-        "orders": 3,
-        "revenueCents": 8700
+        "orders": 2,
+        "revenueCents": 5800
       },
       {
-        "name": "Premium Membership",
+        "name": "Sean's Free Harmony Framework",
         "orders": 1,
-        "revenueCents": 4700
+        "revenueCents": 0
       }
     ]
   },
   "week": {
-    "orders": 69,
-    "revenueCents": 183900
+    "orders": 70,
+    "revenueCents": 182100
   },
   "month": {
-    "orders": 82,
-    "revenueCents": 212100
+    "orders": 92,
+    "revenueCents": 238200
   },
   "ytd": {
-    "orders": 6446,
-    "revenueCents": 14767605
+    "orders": 6456,
+    "revenueCents": 14793705
   }
 }
