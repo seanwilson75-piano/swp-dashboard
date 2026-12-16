@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T08:48:20.497Z",
-  "date": "2026-12-14",
+  "generatedAt": "2026-12-16T05:06:37.923Z",
+  "date": "2026-12-15",
   "yesterday": {
-    "orders": 10,
-    "revenueCents": 23100,
+    "orders": 11,
+    "revenueCents": 25200,
     "topProducts": [
       {
         "name": "Basic Membership",
@@ -12,26 +12,26 @@
       },
       {
         "name": "Basic Membership — 7 Day $1 Trial",
-        "orders": 3,
-        "revenueCents": 5900
+        "orders": 4,
+        "revenueCents": 6000
       },
       {
-        "name": "Master Beginner Fundamentals in 4 Days",
+        "name": "Premium Membership",
         "orders": 1,
-        "revenueCents": 2700
+        "revenueCents": 4700
       }
     ]
   },
   "week": {
-    "orders": 77,
-    "revenueCents": 211875
+    "orders": 82,
+    "revenueCents": 221475
   },
   "month": {
-    "orders": 155,
-    "revenueCents": 410575
+    "orders": 168,
+    "revenueCents": 445175
   },
   "ytd": {
-    "orders": 6519,
-    "revenueCents": 14966080
+    "orders": 6532,
+    "revenueCents": 15000680
   }
 }
