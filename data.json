@@ -1,37 +1,32 @@
 {
-  "generatedAt": "2026-12-16T20:22:21.933Z",
-  "date": "2026-12-15",
+  "generatedAt": "2026-12-17T17:16:37.633Z",
+  "date": "2026-12-16",
   "yesterday": {
-    "orders": 12,
-    "revenueCents": 28100,
+    "orders": 9,
+    "revenueCents": 23300,
     "topProducts": [
       {
-        "name": "Basic Membership",
-        "orders": 6,
-        "revenueCents": 17400
-      },
-      {
         "name": "Basic Membership — 7 Day $1 Trial",
-        "orders": 4,
-        "revenueCents": 6000
+        "orders": 5,
+        "revenueCents": 11700
       },
       {
-        "name": "Premium Membership",
-        "orders": 1,
-        "revenueCents": 4700
+        "name": "Basic Membership",
+        "orders": 4,
+        "revenueCents": 11600
       }
     ]
   },
   "week": {
-    "orders": 83,
-    "revenueCents": 224375
+    "orders": 82,
+    "revenueCents": 221575
   },
   "month": {
-    "orders": 169,
-    "revenueCents": 448075
+    "orders": 178,
+    "revenueCents": 471375
   },
   "ytd": {
-    "orders": 6533,
-    "revenueCents": 15003580
+    "orders": 6542,
+    "revenueCents": 15026880
   }
 }
