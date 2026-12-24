@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-23T18:01:04.105Z",
-  "date": "2026-12-22",
+  "generatedAt": "2026-12-24T17:51:28.321Z",
+  "date": "2026-12-23",
   "yesterday": {
-    "orders": 13,
-    "revenueCents": 26300,
+    "orders": 12,
+    "revenueCents": 26200,
     "topProducts": [
       {
-        "name": "Basic Membership — 7 Day $1 Trial",
-        "orders": 8,
-        "revenueCents": 17600
-      },
-      {
         "name": "Basic Membership",
-        "orders": 3,
-        "revenueCents": 8700
+        "orders": 5,
+        "revenueCents": 14500
       },
       {
-        "name": "Hear Any Chord — Free Ear Training Chart",
-        "orders": 2,
+        "name": "Basic Membership — 7 Day $1 Trial",
+        "orders": 5,
+        "revenueCents": 11700
+      },
+      {
+        "name": "Sean's Free Harmony Framework",
+        "orders": 1,
         "revenueCents": 0
       }
     ]
   },
   "week": {
-    "orders": 83,
-    "revenueCents": 217275
+    "orders": 85,
+    "revenueCents": 215475
   },
   "month": {
-    "orders": 253,
-    "revenueCents": 668250
+    "orders": 265,
+    "revenueCents": 694450
   },
   "ytd": {
-    "orders": 6617,
-    "revenueCents": 15223755
+    "orders": 6629,
+    "revenueCents": 15249955
   }
 }
