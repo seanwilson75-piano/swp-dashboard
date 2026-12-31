@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T23:09:50.268Z",
-  "date": "2026-12-29",
+  "generatedAt": "2026-12-31T18:54:49.187Z",
+  "date": "2026-12-30",
   "yesterday": {
-    "orders": 12,
-    "revenueCents": 20600,
+    "orders": 13,
+    "revenueCents": 23200,
     "topProducts": [
       {
         "name": "Basic Membership",
@@ -12,26 +12,26 @@
       },
       {
         "name": "Basic Membership — 7 Day $1 Trial",
-        "orders": 5,
-        "revenueCents": 6100
+        "orders": 3,
+        "revenueCents": 5900
       },
       {
-        "name": "Hear Any Chord — Free Ear Training Chart",
-        "orders": 2,
-        "revenueCents": 0
+        "name": "27 Musicians Pro Musicians Bundle Pack",
+        "orders": 1,
+        "revenueCents": 2700
       }
     ]
   },
   "week": {
     "orders": 100,
-    "revenueCents": 247200
+    "revenueCents": 241300
   },
   "month": {
-    "orders": 354,
-    "revenueCents": 918350
+    "orders": 367,
+    "revenueCents": 941550
   },
   "ytd": {
-    "orders": 6718,
-    "revenueCents": 15473855
+    "orders": 6731,
+    "revenueCents": 15497055
   }
 }
