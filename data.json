@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-31T18:54:49.187Z",
-  "date": "2026-12-30",
+  "generatedAt": "2027-01-01T18:57:25.257Z",
+  "date": "2026-12-31",
   "yesterday": {
-    "orders": 13,
-    "revenueCents": 23200,
+    "orders": 10,
+    "revenueCents": 24200,
     "topProducts": [
       {
         "name": "Basic Membership",
-        "orders": 5,
-        "revenueCents": 14500
+        "orders": 4,
+        "revenueCents": 10800
       },
       {
-        "name": "Basic Membership — 7 Day $1 Trial",
-        "orders": 3,
-        "revenueCents": 5900
-      },
-      {
-        "name": "27 Musicians Pro Musicians Bundle Pack",
+        "name": "Left Hand Mastery Course",
         "orders": 1,
-        "revenueCents": 2700
+        "revenueCents": 5700
+      },
+      {
+        "name": "Premium Membership",
+        "orders": 1,
+        "revenueCents": 4700
       }
     ]
   },
   "week": {
-    "orders": 100,
-    "revenueCents": 241300
+    "orders": 98,
+    "revenueCents": 234800
   },
   "month": {
-    "orders": 367,
-    "revenueCents": 941550
+    "orders": 379,
+    "revenueCents": 971550
   },
   "ytd": {
-    "orders": 6731,
-    "revenueCents": 15497055
+    "orders": 6743,
+    "revenueCents": 15527055
   }
 }
